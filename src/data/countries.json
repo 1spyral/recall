@@ -1,0 +1,1970 @@
+[
+  {
+    "id": "AFG",
+    "name": "Afghanistan",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Islamic Republic of Afghanistan"
+    ]
+  },
+  {
+    "id": "ALB",
+    "name": "Albania",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Republic of Albania"
+    ]
+  },
+  {
+    "id": "DZA",
+    "name": "Algeria",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "People's Democratic Republic of Algeria"
+    ]
+  },
+  {
+    "id": "AND",
+    "name": "Andorra",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Principality of Andorra"
+    ]
+  },
+  {
+    "id": "AGO",
+    "name": "Angola",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Republic of Angola"
+    ]
+  },
+  {
+    "id": "ATG",
+    "name": "Antigua and Barbuda",
+    "regions": [
+      "North America"
+    ],
+    "aliases": [
+      "Antigua Barbuda"
+    ]
+  },
+  {
+    "id": "ARG",
+    "name": "Argentina",
+    "regions": [
+      "South America"
+    ],
+    "aliases": [
+      "Argentine Republic"
+    ]
+  },
+  {
+    "id": "ARM",
+    "name": "Armenia",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Republic of Armenia"
+    ]
+  },
+  {
+    "id": "AUS",
+    "name": "Australia",
+    "regions": [
+      "Oceania"
+    ],
+    "aliases": [
+      "Commonwealth of Australia"
+    ]
+  },
+  {
+    "id": "AUT",
+    "name": "Austria",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Republic of Austria"
+    ]
+  },
+  {
+    "id": "AZE",
+    "name": "Azerbaijan",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Republic of Azerbaijan"
+    ]
+  },
+  {
+    "id": "BHS",
+    "name": "Bahamas",
+    "regions": [
+      "North America"
+    ],
+    "aliases": [
+      "Commonwealth of the Bahamas",
+      "The Bahamas"
+    ]
+  },
+  {
+    "id": "BHR",
+    "name": "Bahrain",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Kingdom of Bahrain"
+    ]
+  },
+  {
+    "id": "BGD",
+    "name": "Bangladesh",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "People's Republic of Bangladesh"
+    ]
+  },
+  {
+    "id": "BRB",
+    "name": "Barbados",
+    "regions": [
+      "North America"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "BLR",
+    "name": "Belarus",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Republic of Belarus"
+    ]
+  },
+  {
+    "id": "BEL",
+    "name": "Belgium",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Kingdom of Belgium"
+    ]
+  },
+  {
+    "id": "BLZ",
+    "name": "Belize",
+    "regions": [
+      "North America"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "BEN",
+    "name": "Benin",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Republic of Benin"
+    ]
+  },
+  {
+    "id": "BTN",
+    "name": "Bhutan",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Kingdom of Bhutan"
+    ]
+  },
+  {
+    "id": "BOL",
+    "name": "Bolivia",
+    "regions": [
+      "South America"
+    ],
+    "aliases": [
+      "Plurinational State of Bolivia"
+    ]
+  },
+  {
+    "id": "BIH",
+    "name": "Bosnia and Herzegovina",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Bosnia",
+      "Bosnia Herzegovina"
+    ]
+  },
+  {
+    "id": "BWA",
+    "name": "Botswana",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Republic of Botswana"
+    ]
+  },
+  {
+    "id": "BRA",
+    "name": "Brazil",
+    "regions": [
+      "South America"
+    ],
+    "aliases": [
+      "Federative Republic of Brazil"
+    ]
+  },
+  {
+    "id": "BRN",
+    "name": "Brunei",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Nation of Brunei, Abode of Peace",
+      "Brunei Darussalam"
+    ]
+  },
+  {
+    "id": "BGR",
+    "name": "Bulgaria",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Republic of Bulgaria"
+    ]
+  },
+  {
+    "id": "BFA",
+    "name": "Burkina Faso",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "BDI",
+    "name": "Burundi",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Republic of Burundi"
+    ]
+  },
+  {
+    "id": "KHM",
+    "name": "Cambodia",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Kingdom of Cambodia"
+    ]
+  },
+  {
+    "id": "CMR",
+    "name": "Cameroon",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Republic of Cameroon"
+    ]
+  },
+  {
+    "id": "CAN",
+    "name": "Canada",
+    "regions": [
+      "North America"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "CPV",
+    "name": "Cape Verde",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Republic of Cabo Verde",
+      "Cabo Verde"
+    ]
+  },
+  {
+    "id": "CAF",
+    "name": "Central African Republic",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "CAR"
+    ]
+  },
+  {
+    "id": "TCD",
+    "name": "Chad",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Republic of Chad"
+    ]
+  },
+  {
+    "id": "CHL",
+    "name": "Chile",
+    "regions": [
+      "South America"
+    ],
+    "aliases": [
+      "Republic of Chile"
+    ]
+  },
+  {
+    "id": "CHN",
+    "name": "China",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "People's Republic of China"
+    ]
+  },
+  {
+    "id": "COL",
+    "name": "Colombia",
+    "regions": [
+      "South America"
+    ],
+    "aliases": [
+      "Republic of Colombia"
+    ]
+  },
+  {
+    "id": "COM",
+    "name": "Comoros",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Union of the Comoros"
+    ]
+  },
+  {
+    "id": "CRI",
+    "name": "Costa Rica",
+    "regions": [
+      "North America"
+    ],
+    "aliases": [
+      "Republic of Costa Rica"
+    ]
+  },
+  {
+    "id": "CIV",
+    "name": "Côte d’Ivoire",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Ivory Coast",
+      "Republic of Côte d'Ivoire"
+    ]
+  },
+  {
+    "id": "HRV",
+    "name": "Croatia",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Republic of Croatia"
+    ]
+  },
+  {
+    "id": "CUB",
+    "name": "Cuba",
+    "regions": [
+      "North America"
+    ],
+    "aliases": [
+      "Republic of Cuba"
+    ]
+  },
+  {
+    "id": "CYP",
+    "name": "Cyprus",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Republic of Cyprus"
+    ]
+  },
+  {
+    "id": "CZE",
+    "name": "Czechia",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Czech Republic"
+    ]
+  },
+  {
+    "id": "COD",
+    "name": "Democratic Republic of the Congo",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "DR Congo",
+      "DRC",
+      "Congo Kinshasa",
+      "Democratic Republic of Congo"
+    ]
+  },
+  {
+    "id": "DNK",
+    "name": "Denmark",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Kingdom of Denmark"
+    ]
+  },
+  {
+    "id": "DJI",
+    "name": "Djibouti",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Republic of Djibouti"
+    ]
+  },
+  {
+    "id": "DMA",
+    "name": "Dominica",
+    "regions": [
+      "North America"
+    ],
+    "aliases": [
+      "Commonwealth of Dominica"
+    ]
+  },
+  {
+    "id": "DOM",
+    "name": "Dominican Republic",
+    "regions": [
+      "North America"
+    ],
+    "aliases": [
+      "Dominican Rep"
+    ]
+  },
+  {
+    "id": "ECU",
+    "name": "Ecuador",
+    "regions": [
+      "South America"
+    ],
+    "aliases": [
+      "Republic of Ecuador"
+    ]
+  },
+  {
+    "id": "EGY",
+    "name": "Egypt",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Arab Republic of Egypt"
+    ]
+  },
+  {
+    "id": "SLV",
+    "name": "El Salvador",
+    "regions": [
+      "North America"
+    ],
+    "aliases": [
+      "Republic of El Salvador"
+    ]
+  },
+  {
+    "id": "GNQ",
+    "name": "Equatorial Guinea",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Republic of Equatorial Guinea"
+    ]
+  },
+  {
+    "id": "ERI",
+    "name": "Eritrea",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "State of Eritrea"
+    ]
+  },
+  {
+    "id": "EST",
+    "name": "Estonia",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Republic of Estonia"
+    ]
+  },
+  {
+    "id": "SWZ",
+    "name": "Eswatini",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Kingdom of Eswatini",
+      "Swaziland"
+    ]
+  },
+  {
+    "id": "ETH",
+    "name": "Ethiopia",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Federal Democratic Republic of Ethiopia"
+    ]
+  },
+  {
+    "id": "FJI",
+    "name": "Fiji",
+    "regions": [
+      "Oceania"
+    ],
+    "aliases": [
+      "Republic of Fiji"
+    ]
+  },
+  {
+    "id": "FIN",
+    "name": "Finland",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Republic of Finland"
+    ]
+  },
+  {
+    "id": "FRA",
+    "name": "France",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "French Republic"
+    ]
+  },
+  {
+    "id": "GAB",
+    "name": "Gabon",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Gabonese Republic"
+    ]
+  },
+  {
+    "id": "GMB",
+    "name": "Gambia",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Republic of the Gambia",
+      "The Gambia"
+    ]
+  },
+  {
+    "id": "GEO",
+    "name": "Georgia",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "DEU",
+    "name": "Germany",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Federal Republic of Germany"
+    ]
+  },
+  {
+    "id": "GHA",
+    "name": "Ghana",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Republic of Ghana"
+    ]
+  },
+  {
+    "id": "GRC",
+    "name": "Greece",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Hellenic Republic"
+    ]
+  },
+  {
+    "id": "GRD",
+    "name": "Grenada",
+    "regions": [
+      "North America"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "GTM",
+    "name": "Guatemala",
+    "regions": [
+      "North America"
+    ],
+    "aliases": [
+      "Republic of Guatemala"
+    ]
+  },
+  {
+    "id": "GIN",
+    "name": "Guinea",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Republic of Guinea"
+    ]
+  },
+  {
+    "id": "GNB",
+    "name": "Guinea-Bissau",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Republic of Guinea-Bissau"
+    ]
+  },
+  {
+    "id": "GUY",
+    "name": "Guyana",
+    "regions": [
+      "South America"
+    ],
+    "aliases": [
+      "Co-operative Republic of Guyana"
+    ]
+  },
+  {
+    "id": "HTI",
+    "name": "Haiti",
+    "regions": [
+      "North America"
+    ],
+    "aliases": [
+      "Republic of Haiti"
+    ]
+  },
+  {
+    "id": "HND",
+    "name": "Honduras",
+    "regions": [
+      "North America"
+    ],
+    "aliases": [
+      "Republic of Honduras"
+    ]
+  },
+  {
+    "id": "HUN",
+    "name": "Hungary",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "ISL",
+    "name": "Iceland",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "IND",
+    "name": "India",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Republic of India"
+    ]
+  },
+  {
+    "id": "IDN",
+    "name": "Indonesia",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Republic of Indonesia"
+    ]
+  },
+  {
+    "id": "IRN",
+    "name": "Iran",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Islamic Republic of Iran"
+    ]
+  },
+  {
+    "id": "IRQ",
+    "name": "Iraq",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Republic of Iraq"
+    ]
+  },
+  {
+    "id": "IRL",
+    "name": "Ireland",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Republic of Ireland"
+    ]
+  },
+  {
+    "id": "ISR",
+    "name": "Israel",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "State of Israel"
+    ]
+  },
+  {
+    "id": "ITA",
+    "name": "Italy",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Italian Republic"
+    ]
+  },
+  {
+    "id": "JAM",
+    "name": "Jamaica",
+    "regions": [
+      "North America"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "JPN",
+    "name": "Japan",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "JOR",
+    "name": "Jordan",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Hashemite Kingdom of Jordan"
+    ]
+  },
+  {
+    "id": "KAZ",
+    "name": "Kazakhstan",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Republic of Kazakhstan"
+    ]
+  },
+  {
+    "id": "KEN",
+    "name": "Kenya",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Republic of Kenya"
+    ]
+  },
+  {
+    "id": "KIR",
+    "name": "Kiribati",
+    "regions": [
+      "Oceania"
+    ],
+    "aliases": [
+      "Independent and Sovereign Republic of Kiribati"
+    ]
+  },
+  {
+    "id": "UNK",
+    "name": "Kosovo",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Republic of Kosovo"
+    ]
+  },
+  {
+    "id": "KWT",
+    "name": "Kuwait",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "State of Kuwait"
+    ]
+  },
+  {
+    "id": "KGZ",
+    "name": "Kyrgyzstan",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Kyrgyz Republic"
+    ]
+  },
+  {
+    "id": "LAO",
+    "name": "Laos",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Lao People's Democratic Republic",
+      "Lao PDR"
+    ]
+  },
+  {
+    "id": "LVA",
+    "name": "Latvia",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Republic of Latvia"
+    ]
+  },
+  {
+    "id": "LBN",
+    "name": "Lebanon",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Lebanese Republic"
+    ]
+  },
+  {
+    "id": "LSO",
+    "name": "Lesotho",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Kingdom of Lesotho"
+    ]
+  },
+  {
+    "id": "LBR",
+    "name": "Liberia",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Republic of Liberia"
+    ]
+  },
+  {
+    "id": "LBY",
+    "name": "Libya",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "State of Libya"
+    ]
+  },
+  {
+    "id": "LIE",
+    "name": "Liechtenstein",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Principality of Liechtenstein"
+    ]
+  },
+  {
+    "id": "LTU",
+    "name": "Lithuania",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Republic of Lithuania"
+    ]
+  },
+  {
+    "id": "LUX",
+    "name": "Luxembourg",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Grand Duchy of Luxembourg"
+    ]
+  },
+  {
+    "id": "MDG",
+    "name": "Madagascar",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Republic of Madagascar"
+    ]
+  },
+  {
+    "id": "MWI",
+    "name": "Malawi",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Republic of Malawi"
+    ]
+  },
+  {
+    "id": "MYS",
+    "name": "Malaysia",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "MDV",
+    "name": "Maldives",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Republic of the Maldives"
+    ]
+  },
+  {
+    "id": "MLI",
+    "name": "Mali",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Republic of Mali"
+    ]
+  },
+  {
+    "id": "MLT",
+    "name": "Malta",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Republic of Malta"
+    ]
+  },
+  {
+    "id": "MHL",
+    "name": "Marshall Islands",
+    "regions": [
+      "Oceania"
+    ],
+    "aliases": [
+      "Republic of the Marshall Islands"
+    ]
+  },
+  {
+    "id": "MRT",
+    "name": "Mauritania",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Islamic Republic of Mauritania"
+    ]
+  },
+  {
+    "id": "MUS",
+    "name": "Mauritius",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Republic of Mauritius"
+    ]
+  },
+  {
+    "id": "MEX",
+    "name": "Mexico",
+    "regions": [
+      "North America"
+    ],
+    "aliases": [
+      "United Mexican States"
+    ]
+  },
+  {
+    "id": "FSM",
+    "name": "Micronesia",
+    "regions": [
+      "Oceania"
+    ],
+    "aliases": [
+      "Federated States of Micronesia"
+    ]
+  },
+  {
+    "id": "MDA",
+    "name": "Moldova",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Republic of Moldova"
+    ]
+  },
+  {
+    "id": "MCO",
+    "name": "Monaco",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Principality of Monaco"
+    ]
+  },
+  {
+    "id": "MNG",
+    "name": "Mongolia",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "MNE",
+    "name": "Montenegro",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "MAR",
+    "name": "Morocco",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Kingdom of Morocco"
+    ]
+  },
+  {
+    "id": "MOZ",
+    "name": "Mozambique",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Republic of Mozambique"
+    ]
+  },
+  {
+    "id": "MMR",
+    "name": "Myanmar",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Republic of the Union of Myanmar",
+      "Burma"
+    ]
+  },
+  {
+    "id": "NAM",
+    "name": "Namibia",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Republic of Namibia"
+    ]
+  },
+  {
+    "id": "NRU",
+    "name": "Nauru",
+    "regions": [
+      "Oceania"
+    ],
+    "aliases": [
+      "Republic of Nauru"
+    ]
+  },
+  {
+    "id": "NPL",
+    "name": "Nepal",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Federal Democratic Republic of Nepal"
+    ]
+  },
+  {
+    "id": "NLD",
+    "name": "Netherlands",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Kingdom of the Netherlands",
+      "Holland"
+    ]
+  },
+  {
+    "id": "NZL",
+    "name": "New Zealand",
+    "regions": [
+      "Oceania"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "NIC",
+    "name": "Nicaragua",
+    "regions": [
+      "North America"
+    ],
+    "aliases": [
+      "Republic of Nicaragua"
+    ]
+  },
+  {
+    "id": "NER",
+    "name": "Niger",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Republic of Niger"
+    ]
+  },
+  {
+    "id": "NGA",
+    "name": "Nigeria",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Federal Republic of Nigeria"
+    ]
+  },
+  {
+    "id": "PRK",
+    "name": "North Korea",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Democratic People's Republic of Korea",
+      "DPRK"
+    ]
+  },
+  {
+    "id": "MKD",
+    "name": "North Macedonia",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Republic of North Macedonia",
+      "Macedonia"
+    ]
+  },
+  {
+    "id": "NOR",
+    "name": "Norway",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Kingdom of Norway"
+    ]
+  },
+  {
+    "id": "OMN",
+    "name": "Oman",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Sultanate of Oman"
+    ]
+  },
+  {
+    "id": "PAK",
+    "name": "Pakistan",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Islamic Republic of Pakistan"
+    ]
+  },
+  {
+    "id": "PLW",
+    "name": "Palau",
+    "regions": [
+      "Oceania"
+    ],
+    "aliases": [
+      "Republic of Palau"
+    ]
+  },
+  {
+    "id": "PSE",
+    "name": "Palestine",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "State of Palestine"
+    ]
+  },
+  {
+    "id": "PAN",
+    "name": "Panama",
+    "regions": [
+      "North America"
+    ],
+    "aliases": [
+      "Republic of Panama"
+    ]
+  },
+  {
+    "id": "PNG",
+    "name": "Papua New Guinea",
+    "regions": [
+      "Oceania"
+    ],
+    "aliases": [
+      "Independent State of Papua New Guinea"
+    ]
+  },
+  {
+    "id": "PRY",
+    "name": "Paraguay",
+    "regions": [
+      "South America"
+    ],
+    "aliases": [
+      "Republic of Paraguay"
+    ]
+  },
+  {
+    "id": "PER",
+    "name": "Peru",
+    "regions": [
+      "South America"
+    ],
+    "aliases": [
+      "Republic of Peru"
+    ]
+  },
+  {
+    "id": "PHL",
+    "name": "Philippines",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Republic of the Philippines"
+    ]
+  },
+  {
+    "id": "POL",
+    "name": "Poland",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Republic of Poland"
+    ]
+  },
+  {
+    "id": "PRT",
+    "name": "Portugal",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Portuguese Republic"
+    ]
+  },
+  {
+    "id": "QAT",
+    "name": "Qatar",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "State of Qatar"
+    ]
+  },
+  {
+    "id": "COG",
+    "name": "Republic of the Congo",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Congo",
+      "Congo Brazzaville",
+      "Republic of Congo"
+    ]
+  },
+  {
+    "id": "ROU",
+    "name": "Romania",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "RUS",
+    "name": "Russia",
+    "regions": [
+      "Europe",
+      "Asia"
+    ],
+    "aliases": [
+      "Russian Federation"
+    ]
+  },
+  {
+    "id": "RWA",
+    "name": "Rwanda",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Republic of Rwanda"
+    ]
+  },
+  {
+    "id": "KNA",
+    "name": "Saint Kitts and Nevis",
+    "regions": [
+      "North America"
+    ],
+    "aliases": [
+      "Federation of Saint Christopher and Nevis",
+      "St Kitts and Nevis",
+      "St Kitts & Nevis"
+    ]
+  },
+  {
+    "id": "LCA",
+    "name": "Saint Lucia",
+    "regions": [
+      "North America"
+    ],
+    "aliases": [
+      "St Lucia"
+    ]
+  },
+  {
+    "id": "VCT",
+    "name": "Saint Vincent and the Grenadines",
+    "regions": [
+      "North America"
+    ],
+    "aliases": [
+      "St Vincent and the Grenadines"
+    ]
+  },
+  {
+    "id": "WSM",
+    "name": "Samoa",
+    "regions": [
+      "Oceania"
+    ],
+    "aliases": [
+      "Independent State of Samoa"
+    ]
+  },
+  {
+    "id": "SMR",
+    "name": "San Marino",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Most Serene Republic of San Marino"
+    ]
+  },
+  {
+    "id": "STP",
+    "name": "São Tomé and Príncipe",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Democratic Republic of São Tomé and Príncipe",
+      "Sao Tome and Principe"
+    ]
+  },
+  {
+    "id": "SAU",
+    "name": "Saudi Arabia",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Kingdom of Saudi Arabia"
+    ]
+  },
+  {
+    "id": "SEN",
+    "name": "Senegal",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Republic of Senegal"
+    ]
+  },
+  {
+    "id": "SRB",
+    "name": "Serbia",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Republic of Serbia"
+    ]
+  },
+  {
+    "id": "SYC",
+    "name": "Seychelles",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Republic of Seychelles"
+    ]
+  },
+  {
+    "id": "SLE",
+    "name": "Sierra Leone",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Republic of Sierra Leone"
+    ]
+  },
+  {
+    "id": "SGP",
+    "name": "Singapore",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Republic of Singapore"
+    ]
+  },
+  {
+    "id": "SVK",
+    "name": "Slovakia",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Slovak Republic"
+    ]
+  },
+  {
+    "id": "SVN",
+    "name": "Slovenia",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Republic of Slovenia"
+    ]
+  },
+  {
+    "id": "SLB",
+    "name": "Solomon Islands",
+    "regions": [
+      "Oceania"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "SOM",
+    "name": "Somalia",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Federal Republic of Somalia"
+    ]
+  },
+  {
+    "id": "ZAF",
+    "name": "South Africa",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Republic of South Africa"
+    ]
+  },
+  {
+    "id": "KOR",
+    "name": "South Korea",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Republic of Korea"
+    ]
+  },
+  {
+    "id": "SSD",
+    "name": "South Sudan",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Republic of South Sudan"
+    ]
+  },
+  {
+    "id": "ESP",
+    "name": "Spain",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Kingdom of Spain"
+    ]
+  },
+  {
+    "id": "LKA",
+    "name": "Sri Lanka",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Democratic Socialist Republic of Sri Lanka"
+    ]
+  },
+  {
+    "id": "SDN",
+    "name": "Sudan",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Republic of the Sudan"
+    ]
+  },
+  {
+    "id": "SUR",
+    "name": "Suriname",
+    "regions": [
+      "South America"
+    ],
+    "aliases": [
+      "Republic of Suriname"
+    ]
+  },
+  {
+    "id": "SWE",
+    "name": "Sweden",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Kingdom of Sweden"
+    ]
+  },
+  {
+    "id": "CHE",
+    "name": "Switzerland",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Swiss Confederation"
+    ]
+  },
+  {
+    "id": "SYR",
+    "name": "Syria",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Syrian Arab Republic"
+    ]
+  },
+  {
+    "id": "TWN",
+    "name": "Taiwan",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Republic of China (Taiwan)",
+      "Republic of China"
+    ]
+  },
+  {
+    "id": "TJK",
+    "name": "Tajikistan",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Republic of Tajikistan"
+    ]
+  },
+  {
+    "id": "TZA",
+    "name": "Tanzania",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "United Republic of Tanzania"
+    ]
+  },
+  {
+    "id": "THA",
+    "name": "Thailand",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Kingdom of Thailand"
+    ]
+  },
+  {
+    "id": "TLS",
+    "name": "Timor-Leste",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Democratic Republic of Timor-Leste",
+      "East Timor"
+    ]
+  },
+  {
+    "id": "TGO",
+    "name": "Togo",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Togolese Republic"
+    ]
+  },
+  {
+    "id": "TON",
+    "name": "Tonga",
+    "regions": [
+      "Oceania"
+    ],
+    "aliases": [
+      "Kingdom of Tonga"
+    ]
+  },
+  {
+    "id": "TTO",
+    "name": "Trinidad and Tobago",
+    "regions": [
+      "North America"
+    ],
+    "aliases": [
+      "Republic of Trinidad and Tobago",
+      "Trinidad Tobago"
+    ]
+  },
+  {
+    "id": "TUN",
+    "name": "Tunisia",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Tunisian Republic"
+    ]
+  },
+  {
+    "id": "TUR",
+    "name": "Türkiye",
+    "regions": [
+      "Europe",
+      "Asia"
+    ],
+    "aliases": [
+      "Republic of Türkiye",
+      "Turkey"
+    ]
+  },
+  {
+    "id": "TKM",
+    "name": "Turkmenistan",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "TUV",
+    "name": "Tuvalu",
+    "regions": [
+      "Oceania"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "UGA",
+    "name": "Uganda",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Republic of Uganda"
+    ]
+  },
+  {
+    "id": "UKR",
+    "name": "Ukraine",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "ARE",
+    "name": "United Arab Emirates",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "UAE"
+    ]
+  },
+  {
+    "id": "GBR",
+    "name": "United Kingdom",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "United Kingdom of Great Britain and Northern Ireland",
+      "UK",
+      "Great Britain",
+      "Britain"
+    ]
+  },
+  {
+    "id": "USA",
+    "name": "United States",
+    "regions": [
+      "North America"
+    ],
+    "aliases": [
+      "United States of America",
+      "US",
+      "USA",
+      "U.S.A.",
+      "America"
+    ]
+  },
+  {
+    "id": "URY",
+    "name": "Uruguay",
+    "regions": [
+      "South America"
+    ],
+    "aliases": [
+      "Oriental Republic of Uruguay"
+    ]
+  },
+  {
+    "id": "UZB",
+    "name": "Uzbekistan",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Republic of Uzbekistan"
+    ]
+  },
+  {
+    "id": "VUT",
+    "name": "Vanuatu",
+    "regions": [
+      "Oceania"
+    ],
+    "aliases": [
+      "Republic of Vanuatu"
+    ]
+  },
+  {
+    "id": "VAT",
+    "name": "Vatican City",
+    "regions": [
+      "Europe"
+    ],
+    "aliases": [
+      "Vatican City State",
+      "Vatican",
+      "Holy See"
+    ]
+  },
+  {
+    "id": "VEN",
+    "name": "Venezuela",
+    "regions": [
+      "South America"
+    ],
+    "aliases": [
+      "Bolivarian Republic of Venezuela"
+    ]
+  },
+  {
+    "id": "VNM",
+    "name": "Vietnam",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Socialist Republic of Vietnam",
+      "Viet Nam"
+    ]
+  },
+  {
+    "id": "YEM",
+    "name": "Yemen",
+    "regions": [
+      "Asia"
+    ],
+    "aliases": [
+      "Republic of Yemen"
+    ]
+  },
+  {
+    "id": "ZMB",
+    "name": "Zambia",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Republic of Zambia"
+    ]
+  },
+  {
+    "id": "ZWE",
+    "name": "Zimbabwe",
+    "regions": [
+      "Africa"
+    ],
+    "aliases": [
+      "Republic of Zimbabwe"
+    ]
+  }
+]

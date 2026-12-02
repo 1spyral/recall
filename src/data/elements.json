@@ -1,0 +1,1064 @@
+[
+  {
+    "id": "H",
+    "name": "Hydrogen",
+    "symbol": "H",
+    "number": 1,
+    "column": 1,
+    "row": 1,
+    "category": "diatomic nonmetal"
+  },
+  {
+    "id": "He",
+    "name": "Helium",
+    "symbol": "He",
+    "number": 2,
+    "column": 18,
+    "row": 1,
+    "category": "noble gas"
+  },
+  {
+    "id": "Li",
+    "name": "Lithium",
+    "symbol": "Li",
+    "number": 3,
+    "column": 1,
+    "row": 2,
+    "category": "alkali metal"
+  },
+  {
+    "id": "Be",
+    "name": "Beryllium",
+    "symbol": "Be",
+    "number": 4,
+    "column": 2,
+    "row": 2,
+    "category": "alkaline earth metal"
+  },
+  {
+    "id": "B",
+    "name": "Boron",
+    "symbol": "B",
+    "number": 5,
+    "column": 13,
+    "row": 2,
+    "category": "metalloid"
+  },
+  {
+    "id": "C",
+    "name": "Carbon",
+    "symbol": "C",
+    "number": 6,
+    "column": 14,
+    "row": 2,
+    "category": "polyatomic nonmetal"
+  },
+  {
+    "id": "N",
+    "name": "Nitrogen",
+    "symbol": "N",
+    "number": 7,
+    "column": 15,
+    "row": 2,
+    "category": "diatomic nonmetal"
+  },
+  {
+    "id": "O",
+    "name": "Oxygen",
+    "symbol": "O",
+    "number": 8,
+    "column": 16,
+    "row": 2,
+    "category": "diatomic nonmetal"
+  },
+  {
+    "id": "F",
+    "name": "Fluorine",
+    "symbol": "F",
+    "number": 9,
+    "column": 17,
+    "row": 2,
+    "category": "diatomic nonmetal"
+  },
+  {
+    "id": "Ne",
+    "name": "Neon",
+    "symbol": "Ne",
+    "number": 10,
+    "column": 18,
+    "row": 2,
+    "category": "noble gas"
+  },
+  {
+    "id": "Na",
+    "name": "Sodium",
+    "symbol": "Na",
+    "number": 11,
+    "column": 1,
+    "row": 3,
+    "category": "alkali metal"
+  },
+  {
+    "id": "Mg",
+    "name": "Magnesium",
+    "symbol": "Mg",
+    "number": 12,
+    "column": 2,
+    "row": 3,
+    "category": "alkaline earth metal"
+  },
+  {
+    "id": "Al",
+    "name": "Aluminium",
+    "symbol": "Al",
+    "number": 13,
+    "column": 13,
+    "row": 3,
+    "category": "post-transition metal"
+  },
+  {
+    "id": "Si",
+    "name": "Silicon",
+    "symbol": "Si",
+    "number": 14,
+    "column": 14,
+    "row": 3,
+    "category": "metalloid"
+  },
+  {
+    "id": "P",
+    "name": "Phosphorus",
+    "symbol": "P",
+    "number": 15,
+    "column": 15,
+    "row": 3,
+    "category": "polyatomic nonmetal"
+  },
+  {
+    "id": "S",
+    "name": "Sulfur",
+    "symbol": "S",
+    "number": 16,
+    "column": 16,
+    "row": 3,
+    "category": "polyatomic nonmetal"
+  },
+  {
+    "id": "Cl",
+    "name": "Chlorine",
+    "symbol": "Cl",
+    "number": 17,
+    "column": 17,
+    "row": 3,
+    "category": "diatomic nonmetal"
+  },
+  {
+    "id": "Ar",
+    "name": "Argon",
+    "symbol": "Ar",
+    "number": 18,
+    "column": 18,
+    "row": 3,
+    "category": "noble gas"
+  },
+  {
+    "id": "K",
+    "name": "Potassium",
+    "symbol": "K",
+    "number": 19,
+    "column": 1,
+    "row": 4,
+    "category": "alkali metal"
+  },
+  {
+    "id": "Ca",
+    "name": "Calcium",
+    "symbol": "Ca",
+    "number": 20,
+    "column": 2,
+    "row": 4,
+    "category": "alkaline earth metal"
+  },
+  {
+    "id": "Sc",
+    "name": "Scandium",
+    "symbol": "Sc",
+    "number": 21,
+    "column": 3,
+    "row": 4,
+    "category": "transition metal"
+  },
+  {
+    "id": "Ti",
+    "name": "Titanium",
+    "symbol": "Ti",
+    "number": 22,
+    "column": 4,
+    "row": 4,
+    "category": "transition metal"
+  },
+  {
+    "id": "V",
+    "name": "Vanadium",
+    "symbol": "V",
+    "number": 23,
+    "column": 5,
+    "row": 4,
+    "category": "transition metal"
+  },
+  {
+    "id": "Cr",
+    "name": "Chromium",
+    "symbol": "Cr",
+    "number": 24,
+    "column": 6,
+    "row": 4,
+    "category": "transition metal"
+  },
+  {
+    "id": "Mn",
+    "name": "Manganese",
+    "symbol": "Mn",
+    "number": 25,
+    "column": 7,
+    "row": 4,
+    "category": "transition metal"
+  },
+  {
+    "id": "Fe",
+    "name": "Iron",
+    "symbol": "Fe",
+    "number": 26,
+    "column": 8,
+    "row": 4,
+    "category": "transition metal"
+  },
+  {
+    "id": "Co",
+    "name": "Cobalt",
+    "symbol": "Co",
+    "number": 27,
+    "column": 9,
+    "row": 4,
+    "category": "transition metal"
+  },
+  {
+    "id": "Ni",
+    "name": "Nickel",
+    "symbol": "Ni",
+    "number": 28,
+    "column": 10,
+    "row": 4,
+    "category": "transition metal"
+  },
+  {
+    "id": "Cu",
+    "name": "Copper",
+    "symbol": "Cu",
+    "number": 29,
+    "column": 11,
+    "row": 4,
+    "category": "transition metal"
+  },
+  {
+    "id": "Zn",
+    "name": "Zinc",
+    "symbol": "Zn",
+    "number": 30,
+    "column": 12,
+    "row": 4,
+    "category": "transition metal"
+  },
+  {
+    "id": "Ga",
+    "name": "Gallium",
+    "symbol": "Ga",
+    "number": 31,
+    "column": 13,
+    "row": 4,
+    "category": "post-transition metal"
+  },
+  {
+    "id": "Ge",
+    "name": "Germanium",
+    "symbol": "Ge",
+    "number": 32,
+    "column": 14,
+    "row": 4,
+    "category": "metalloid"
+  },
+  {
+    "id": "As",
+    "name": "Arsenic",
+    "symbol": "As",
+    "number": 33,
+    "column": 15,
+    "row": 4,
+    "category": "metalloid"
+  },
+  {
+    "id": "Se",
+    "name": "Selenium",
+    "symbol": "Se",
+    "number": 34,
+    "column": 16,
+    "row": 4,
+    "category": "polyatomic nonmetal"
+  },
+  {
+    "id": "Br",
+    "name": "Bromine",
+    "symbol": "Br",
+    "number": 35,
+    "column": 17,
+    "row": 4,
+    "category": "diatomic nonmetal"
+  },
+  {
+    "id": "Kr",
+    "name": "Krypton",
+    "symbol": "Kr",
+    "number": 36,
+    "column": 18,
+    "row": 4,
+    "category": "noble gas"
+  },
+  {
+    "id": "Rb",
+    "name": "Rubidium",
+    "symbol": "Rb",
+    "number": 37,
+    "column": 1,
+    "row": 5,
+    "category": "alkali metal"
+  },
+  {
+    "id": "Sr",
+    "name": "Strontium",
+    "symbol": "Sr",
+    "number": 38,
+    "column": 2,
+    "row": 5,
+    "category": "alkaline earth metal"
+  },
+  {
+    "id": "Y",
+    "name": "Yttrium",
+    "symbol": "Y",
+    "number": 39,
+    "column": 3,
+    "row": 5,
+    "category": "transition metal"
+  },
+  {
+    "id": "Zr",
+    "name": "Zirconium",
+    "symbol": "Zr",
+    "number": 40,
+    "column": 4,
+    "row": 5,
+    "category": "transition metal"
+  },
+  {
+    "id": "Nb",
+    "name": "Niobium",
+    "symbol": "Nb",
+    "number": 41,
+    "column": 5,
+    "row": 5,
+    "category": "transition metal"
+  },
+  {
+    "id": "Mo",
+    "name": "Molybdenum",
+    "symbol": "Mo",
+    "number": 42,
+    "column": 6,
+    "row": 5,
+    "category": "transition metal"
+  },
+  {
+    "id": "Tc",
+    "name": "Technetium",
+    "symbol": "Tc",
+    "number": 43,
+    "column": 7,
+    "row": 5,
+    "category": "transition metal"
+  },
+  {
+    "id": "Ru",
+    "name": "Ruthenium",
+    "symbol": "Ru",
+    "number": 44,
+    "column": 8,
+    "row": 5,
+    "category": "transition metal"
+  },
+  {
+    "id": "Rh",
+    "name": "Rhodium",
+    "symbol": "Rh",
+    "number": 45,
+    "column": 9,
+    "row": 5,
+    "category": "transition metal"
+  },
+  {
+    "id": "Pd",
+    "name": "Palladium",
+    "symbol": "Pd",
+    "number": 46,
+    "column": 10,
+    "row": 5,
+    "category": "transition metal"
+  },
+  {
+    "id": "Ag",
+    "name": "Silver",
+    "symbol": "Ag",
+    "number": 47,
+    "column": 11,
+    "row": 5,
+    "category": "transition metal"
+  },
+  {
+    "id": "Cd",
+    "name": "Cadmium",
+    "symbol": "Cd",
+    "number": 48,
+    "column": 12,
+    "row": 5,
+    "category": "transition metal"
+  },
+  {
+    "id": "In",
+    "name": "Indium",
+    "symbol": "In",
+    "number": 49,
+    "column": 13,
+    "row": 5,
+    "category": "post-transition metal"
+  },
+  {
+    "id": "Sn",
+    "name": "Tin",
+    "symbol": "Sn",
+    "number": 50,
+    "column": 14,
+    "row": 5,
+    "category": "post-transition metal"
+  },
+  {
+    "id": "Sb",
+    "name": "Antimony",
+    "symbol": "Sb",
+    "number": 51,
+    "column": 15,
+    "row": 5,
+    "category": "metalloid"
+  },
+  {
+    "id": "Te",
+    "name": "Tellurium",
+    "symbol": "Te",
+    "number": 52,
+    "column": 16,
+    "row": 5,
+    "category": "metalloid"
+  },
+  {
+    "id": "I",
+    "name": "Iodine",
+    "symbol": "I",
+    "number": 53,
+    "column": 17,
+    "row": 5,
+    "category": "diatomic nonmetal"
+  },
+  {
+    "id": "Xe",
+    "name": "Xenon",
+    "symbol": "Xe",
+    "number": 54,
+    "column": 18,
+    "row": 5,
+    "category": "noble gas"
+  },
+  {
+    "id": "Cs",
+    "name": "Cesium",
+    "symbol": "Cs",
+    "number": 55,
+    "column": 1,
+    "row": 6,
+    "category": "alkali metal"
+  },
+  {
+    "id": "Ba",
+    "name": "Barium",
+    "symbol": "Ba",
+    "number": 56,
+    "column": 2,
+    "row": 6,
+    "category": "alkaline earth metal"
+  },
+  {
+    "id": "La",
+    "name": "Lanthanum",
+    "symbol": "La",
+    "number": 57,
+    "column": 3,
+    "row": 9,
+    "category": "lanthanide"
+  },
+  {
+    "id": "Ce",
+    "name": "Cerium",
+    "symbol": "Ce",
+    "number": 58,
+    "column": 4,
+    "row": 9,
+    "category": "lanthanide"
+  },
+  {
+    "id": "Pr",
+    "name": "Praseodymium",
+    "symbol": "Pr",
+    "number": 59,
+    "column": 5,
+    "row": 9,
+    "category": "lanthanide"
+  },
+  {
+    "id": "Nd",
+    "name": "Neodymium",
+    "symbol": "Nd",
+    "number": 60,
+    "column": 6,
+    "row": 9,
+    "category": "lanthanide"
+  },
+  {
+    "id": "Pm",
+    "name": "Promethium",
+    "symbol": "Pm",
+    "number": 61,
+    "column": 7,
+    "row": 9,
+    "category": "lanthanide"
+  },
+  {
+    "id": "Sm",
+    "name": "Samarium",
+    "symbol": "Sm",
+    "number": 62,
+    "column": 8,
+    "row": 9,
+    "category": "lanthanide"
+  },
+  {
+    "id": "Eu",
+    "name": "Europium",
+    "symbol": "Eu",
+    "number": 63,
+    "column": 9,
+    "row": 9,
+    "category": "lanthanide"
+  },
+  {
+    "id": "Gd",
+    "name": "Gadolinium",
+    "symbol": "Gd",
+    "number": 64,
+    "column": 10,
+    "row": 9,
+    "category": "lanthanide"
+  },
+  {
+    "id": "Tb",
+    "name": "Terbium",
+    "symbol": "Tb",
+    "number": 65,
+    "column": 11,
+    "row": 9,
+    "category": "lanthanide"
+  },
+  {
+    "id": "Dy",
+    "name": "Dysprosium",
+    "symbol": "Dy",
+    "number": 66,
+    "column": 12,
+    "row": 9,
+    "category": "lanthanide"
+  },
+  {
+    "id": "Ho",
+    "name": "Holmium",
+    "symbol": "Ho",
+    "number": 67,
+    "column": 13,
+    "row": 9,
+    "category": "lanthanide"
+  },
+  {
+    "id": "Er",
+    "name": "Erbium",
+    "symbol": "Er",
+    "number": 68,
+    "column": 14,
+    "row": 9,
+    "category": "lanthanide"
+  },
+  {
+    "id": "Tm",
+    "name": "Thulium",
+    "symbol": "Tm",
+    "number": 69,
+    "column": 15,
+    "row": 9,
+    "category": "lanthanide"
+  },
+  {
+    "id": "Yb",
+    "name": "Ytterbium",
+    "symbol": "Yb",
+    "number": 70,
+    "column": 16,
+    "row": 9,
+    "category": "lanthanide"
+  },
+  {
+    "id": "Lu",
+    "name": "Lutetium",
+    "symbol": "Lu",
+    "number": 71,
+    "column": 17,
+    "row": 9,
+    "category": "lanthanide"
+  },
+  {
+    "id": "Hf",
+    "name": "Hafnium",
+    "symbol": "Hf",
+    "number": 72,
+    "column": 4,
+    "row": 6,
+    "category": "transition metal"
+  },
+  {
+    "id": "Ta",
+    "name": "Tantalum",
+    "symbol": "Ta",
+    "number": 73,
+    "column": 5,
+    "row": 6,
+    "category": "transition metal"
+  },
+  {
+    "id": "W",
+    "name": "Tungsten",
+    "symbol": "W",
+    "number": 74,
+    "column": 6,
+    "row": 6,
+    "category": "transition metal"
+  },
+  {
+    "id": "Re",
+    "name": "Rhenium",
+    "symbol": "Re",
+    "number": 75,
+    "column": 7,
+    "row": 6,
+    "category": "transition metal"
+  },
+  {
+    "id": "Os",
+    "name": "Osmium",
+    "symbol": "Os",
+    "number": 76,
+    "column": 8,
+    "row": 6,
+    "category": "transition metal"
+  },
+  {
+    "id": "Ir",
+    "name": "Iridium",
+    "symbol": "Ir",
+    "number": 77,
+    "column": 9,
+    "row": 6,
+    "category": "transition metal"
+  },
+  {
+    "id": "Pt",
+    "name": "Platinum",
+    "symbol": "Pt",
+    "number": 78,
+    "column": 10,
+    "row": 6,
+    "category": "transition metal"
+  },
+  {
+    "id": "Au",
+    "name": "Gold",
+    "symbol": "Au",
+    "number": 79,
+    "column": 11,
+    "row": 6,
+    "category": "transition metal"
+  },
+  {
+    "id": "Hg",
+    "name": "Mercury",
+    "symbol": "Hg",
+    "number": 80,
+    "column": 12,
+    "row": 6,
+    "category": "transition metal"
+  },
+  {
+    "id": "Tl",
+    "name": "Thallium",
+    "symbol": "Tl",
+    "number": 81,
+    "column": 13,
+    "row": 6,
+    "category": "post-transition metal"
+  },
+  {
+    "id": "Pb",
+    "name": "Lead",
+    "symbol": "Pb",
+    "number": 82,
+    "column": 14,
+    "row": 6,
+    "category": "post-transition metal"
+  },
+  {
+    "id": "Bi",
+    "name": "Bismuth",
+    "symbol": "Bi",
+    "number": 83,
+    "column": 15,
+    "row": 6,
+    "category": "post-transition metal"
+  },
+  {
+    "id": "Po",
+    "name": "Polonium",
+    "symbol": "Po",
+    "number": 84,
+    "column": 16,
+    "row": 6,
+    "category": "post-transition metal"
+  },
+  {
+    "id": "At",
+    "name": "Astatine",
+    "symbol": "At",
+    "number": 85,
+    "column": 17,
+    "row": 6,
+    "category": "metalloid"
+  },
+  {
+    "id": "Rn",
+    "name": "Radon",
+    "symbol": "Rn",
+    "number": 86,
+    "column": 18,
+    "row": 6,
+    "category": "noble gas"
+  },
+  {
+    "id": "Fr",
+    "name": "Francium",
+    "symbol": "Fr",
+    "number": 87,
+    "column": 1,
+    "row": 7,
+    "category": "alkali metal"
+  },
+  {
+    "id": "Ra",
+    "name": "Radium",
+    "symbol": "Ra",
+    "number": 88,
+    "column": 2,
+    "row": 7,
+    "category": "alkaline earth metal"
+  },
+  {
+    "id": "Ac",
+    "name": "Actinium",
+    "symbol": "Ac",
+    "number": 89,
+    "column": 3,
+    "row": 10,
+    "category": "actinide"
+  },
+  {
+    "id": "Th",
+    "name": "Thorium",
+    "symbol": "Th",
+    "number": 90,
+    "column": 4,
+    "row": 10,
+    "category": "actinide"
+  },
+  {
+    "id": "Pa",
+    "name": "Protactinium",
+    "symbol": "Pa",
+    "number": 91,
+    "column": 5,
+    "row": 10,
+    "category": "actinide"
+  },
+  {
+    "id": "U",
+    "name": "Uranium",
+    "symbol": "U",
+    "number": 92,
+    "column": 6,
+    "row": 10,
+    "category": "actinide"
+  },
+  {
+    "id": "Np",
+    "name": "Neptunium",
+    "symbol": "Np",
+    "number": 93,
+    "column": 7,
+    "row": 10,
+    "category": "actinide"
+  },
+  {
+    "id": "Pu",
+    "name": "Plutonium",
+    "symbol": "Pu",
+    "number": 94,
+    "column": 8,
+    "row": 10,
+    "category": "actinide"
+  },
+  {
+    "id": "Am",
+    "name": "Americium",
+    "symbol": "Am",
+    "number": 95,
+    "column": 9,
+    "row": 10,
+    "category": "actinide"
+  },
+  {
+    "id": "Cm",
+    "name": "Curium",
+    "symbol": "Cm",
+    "number": 96,
+    "column": 10,
+    "row": 10,
+    "category": "actinide"
+  },
+  {
+    "id": "Bk",
+    "name": "Berkelium",
+    "symbol": "Bk",
+    "number": 97,
+    "column": 11,
+    "row": 10,
+    "category": "actinide"
+  },
+  {
+    "id": "Cf",
+    "name": "Californium",
+    "symbol": "Cf",
+    "number": 98,
+    "column": 12,
+    "row": 10,
+    "category": "actinide"
+  },
+  {
+    "id": "Es",
+    "name": "Einsteinium",
+    "symbol": "Es",
+    "number": 99,
+    "column": 13,
+    "row": 10,
+    "category": "actinide"
+  },
+  {
+    "id": "Fm",
+    "name": "Fermium",
+    "symbol": "Fm",
+    "number": 100,
+    "column": 14,
+    "row": 10,
+    "category": "actinide"
+  },
+  {
+    "id": "Md",
+    "name": "Mendelevium",
+    "symbol": "Md",
+    "number": 101,
+    "column": 15,
+    "row": 10,
+    "category": "actinide"
+  },
+  {
+    "id": "No",
+    "name": "Nobelium",
+    "symbol": "No",
+    "number": 102,
+    "column": 16,
+    "row": 10,
+    "category": "actinide"
+  },
+  {
+    "id": "Lr",
+    "name": "Lawrencium",
+    "symbol": "Lr",
+    "number": 103,
+    "column": 17,
+    "row": 10,
+    "category": "actinide"
+  },
+  {
+    "id": "Rf",
+    "name": "Rutherfordium",
+    "symbol": "Rf",
+    "number": 104,
+    "column": 4,
+    "row": 7,
+    "category": "transition metal"
+  },
+  {
+    "id": "Db",
+    "name": "Dubnium",
+    "symbol": "Db",
+    "number": 105,
+    "column": 5,
+    "row": 7,
+    "category": "transition metal"
+  },
+  {
+    "id": "Sg",
+    "name": "Seaborgium",
+    "symbol": "Sg",
+    "number": 106,
+    "column": 6,
+    "row": 7,
+    "category": "transition metal"
+  },
+  {
+    "id": "Bh",
+    "name": "Bohrium",
+    "symbol": "Bh",
+    "number": 107,
+    "column": 7,
+    "row": 7,
+    "category": "transition metal"
+  },
+  {
+    "id": "Hs",
+    "name": "Hassium",
+    "symbol": "Hs",
+    "number": 108,
+    "column": 8,
+    "row": 7,
+    "category": "transition metal"
+  },
+  {
+    "id": "Mt",
+    "name": "Meitnerium",
+    "symbol": "Mt",
+    "number": 109,
+    "column": 9,
+    "row": 7,
+    "category": "unknown, probably transition metal"
+  },
+  {
+    "id": "Ds",
+    "name": "Darmstadtium",
+    "symbol": "Ds",
+    "number": 110,
+    "column": 10,
+    "row": 7,
+    "category": "unknown, probably transition metal"
+  },
+  {
+    "id": "Rg",
+    "name": "Roentgenium",
+    "symbol": "Rg",
+    "number": 111,
+    "column": 11,
+    "row": 7,
+    "category": "unknown, probably transition metal"
+  },
+  {
+    "id": "Cn",
+    "name": "Copernicium",
+    "symbol": "Cn",
+    "number": 112,
+    "column": 12,
+    "row": 7,
+    "category": "transition metal"
+  },
+  {
+    "id": "Nh",
+    "name": "Nihonium",
+    "symbol": "Nh",
+    "number": 113,
+    "column": 13,
+    "row": 7,
+    "category": "unknown, probably transition metal"
+  },
+  {
+    "id": "Fl",
+    "name": "Flerovium",
+    "symbol": "Fl",
+    "number": 114,
+    "column": 14,
+    "row": 7,
+    "category": "post-transition metal"
+  },
+  {
+    "id": "Mc",
+    "name": "Moscovium",
+    "symbol": "Mc",
+    "number": 115,
+    "column": 15,
+    "row": 7,
+    "category": "unknown, probably post-transition metal"
+  },
+  {
+    "id": "Lv",
+    "name": "Livermorium",
+    "symbol": "Lv",
+    "number": 116,
+    "column": 16,
+    "row": 7,
+    "category": "unknown, probably post-transition metal"
+  },
+  {
+    "id": "Ts",
+    "name": "Tennessine",
+    "symbol": "Ts",
+    "number": 117,
+    "column": 17,
+    "row": 7,
+    "category": "unknown, probably metalloid"
+  },
+  {
+    "id": "Og",
+    "name": "Oganesson",
+    "symbol": "Og",
+    "number": 118,
+    "column": 18,
+    "row": 7,
+    "category": "unknown, predicted to be noble gas"
+  }
+]
